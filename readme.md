@@ -16,3 +16,5 @@ python screen_ocr_app.py
 
 to build the app
 py -m PyInstaller --noconfirm --onefile --windowed screen_ocr_app.py
+
+make sure to have the .exe and .env on the same location
